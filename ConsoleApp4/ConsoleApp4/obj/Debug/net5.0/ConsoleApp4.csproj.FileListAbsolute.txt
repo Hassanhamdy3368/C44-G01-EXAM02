@@ -1,0 +1,15 @@
+E:\backend\c#\ConsoleApp4\ConsoleApp4\bin\Debug\net5.0\ConsoleApp4.exe
+E:\backend\c#\ConsoleApp4\ConsoleApp4\bin\Debug\net5.0\ConsoleApp4.deps.json
+E:\backend\c#\ConsoleApp4\ConsoleApp4\bin\Debug\net5.0\ConsoleApp4.runtimeconfig.json
+E:\backend\c#\ConsoleApp4\ConsoleApp4\bin\Debug\net5.0\ConsoleApp4.runtimeconfig.dev.json
+E:\backend\c#\ConsoleApp4\ConsoleApp4\bin\Debug\net5.0\ConsoleApp4.dll
+E:\backend\c#\ConsoleApp4\ConsoleApp4\bin\Debug\net5.0\ConsoleApp4.pdb
+E:\backend\c#\ConsoleApp4\ConsoleApp4\obj\Debug\net5.0\ConsoleApp4.GeneratedMSBuildEditorConfig.editorconfig
+E:\backend\c#\ConsoleApp4\ConsoleApp4\obj\Debug\net5.0\ConsoleApp4.AssemblyInfoInputs.cache
+E:\backend\c#\ConsoleApp4\ConsoleApp4\obj\Debug\net5.0\ConsoleApp4.AssemblyInfo.cs
+E:\backend\c#\ConsoleApp4\ConsoleApp4\obj\Debug\net5.0\ConsoleApp4.csproj.CoreCompileInputs.cache
+E:\backend\c#\ConsoleApp4\ConsoleApp4\obj\Debug\net5.0\ConsoleApp4.dll
+E:\backend\c#\ConsoleApp4\ConsoleApp4\obj\Debug\net5.0\refint\ConsoleApp4.dll
+E:\backend\c#\ConsoleApp4\ConsoleApp4\obj\Debug\net5.0\ConsoleApp4.pdb
+E:\backend\c#\ConsoleApp4\ConsoleApp4\obj\Debug\net5.0\ConsoleApp4.genruntimeconfig.cache
+E:\backend\c#\ConsoleApp4\ConsoleApp4\obj\Debug\net5.0\ref\ConsoleApp4.dll
